@@ -1,0 +1,68 @@
+source,field,missing,distinct,selected
+Material,material,0,10548,True
+Material Description,material_description,0,10167,True
+Plant,plant,0,6,True
+Storage Location,storage_location,3151,46,True
+Movement Type,movement_type,0,11,True
+Special Stock,special_stock,61567,1,False
+Material Document,material_document,0,28244,True
+Material Doc.Item,material_doc_item,0,273,True
+Posting Date,posting_date,0,1212,True
+Qty in Un. of Entry,qty_in_un_of_entry,0,1626,True
+Unit of Entry,unit_of_entry,0,27,True
+Batch,batch,60769,197,True
+Order,order,39915,189,False
+Reference,reference,6701,16620,False
+Movement Type Text,movement_type_text,0,14,True
+Asset,asset,61567,1,False
+Subnumber,subnumber,61567,1,False
+Counter,counter,0,1,False
+Routing number for operations,routing_number_for_operations,0,1,False
+Document Date,document_date,0,1329,False
+Qty in OPUn,qty_in_opun,0,652,False
+Order Price Unit,order_price_unit,36678,27,False
+Order Unit,order_unit,36672,27,False
+Qty in order unit,qty_in_order_unit,0,652,False
+Company Code,company_code,0,1,False
+Valuation Type,valuation_type,61567,1,False
+Entry Date,entry_date,0,1213,False
+Time of Entry,time_of_entry,0,19859,False
+Amount in LC,amount_in_lc,0,30503,True
+Purchase Order,purchase_order,36584,8939,True
+Smart Number,smart_number,61567,1,False
+Item,item,0,116,False
+Ext. Amount in Local Currency,ext_amount_in_local_currency,0,1,False
+Sales Value,sales_value,0,1,False
+Reason for Movement,reason_for_movement,0,3,False
+Sales Order,sales_order,61567,1,False
+Sales Order Schedule,sales_order_schedule,0,1,False
+Sales Order Item,sales_order_item,0,1,False
+Cost Center,cost_center,33271,66,False
+Customer,customer,61567,1,False
+Movement indicator,movement_indicator,36672,3,False
+Consumption,consumption,58417,2,True
+Receipt Indicator,receipt_indicator,61560,2,True
+Supplier,supplier,36591,684,True
+Sales Order.1,sales_order_1,61567,1,False
+Sales order item,sales_order_item_2,0,1,False
+Base Unit of Measure,base_unit_of_measure,0,26,True
+Quantity,quantity,0,1626,True
+Material Doc. Year,material_doc_year,0,5,True
+Network,network,61567,1,False
+Activity,activity,61567,1,False
+WBS Element,wbs_element,61567,1,False
+Reservation,reservation,0,3023,False
+Item No.Stock Transfer Reserv.,item_no_stock_transfer_reserv,0,50,False
+Debit/Credit ind,debit_credit_ind,0,2,True
+User name,user_name,0,26,False
+Trans./Event Type,trans_event_type,0,4,False
+Sales Value inc. VAT,sales_value_inc_vat,0,1,False
+Currency,currency,0,1,True
+Goods Receipt/Issue Slip,goods_receipt_issue_slip,61567,1,False
+Item automatically created,item_automatically_created,57289,2,False
+Original Line Item,original_line_item,0,1,False
+Multiple Account Assignment,multiple_account_assignment,61567,1,False
+Product Code,product_code,61540,2,False
+Product Description,product_description,61540,2,False
+Material Type,material_type,0,2,True
+Vendor Code,vendor_code,37213,571,True

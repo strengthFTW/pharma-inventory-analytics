@@ -1,0 +1,11 @@
+archive/
+data/raw/
+data/processed/
+*.pbix
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.xlsx
+*.pkl
+!/dashboard/Inventory.pbix
